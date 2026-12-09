@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+header {
+  max-width: 1600px;
+}
+body {
+  margin: 0;
+  padding: 14px 20px;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+  max-width: 1600px;
+}
+
+.nawigacja {
+  height: 48px;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  border: 1px solid #222;
+  background: #fff;
+}
+
+.smth, .contact {
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.smth {
+  color: #111;
+  background: #caff5d;
+  border-right: 1px solid #222;
+  margin: 0%;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.links a {
+  color: #111;
+  text-decoration: none;
+}
+
+.contact {
+  gap: 8px;
+  color: #fff;
+  background: #7950f2;
+  border-left: 1px solid #222;
+
+}
+
+@media (max-width: 650px) {
+  .links {
+    gap: 10px;
+  }
+
+    .links a {
+    font-size: 8px;
+  }
+
+    .smth, .contact {
+    padding: 0 10px;
+    font-size: 9px;
+  }
+}
+
+
+
+.container { 
+   position: relative; 
+   width: 100%;
+}
+
+.kartka { 
+   position: absolute; 
+   top: 200px; 
+   left: 0; 
+   width: 100%; 
+}
